@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-**Campaign Bible**
+**Campaign Guide**
 - [World](world)
 - [Geography](geography)
 - [Factions](factions)
