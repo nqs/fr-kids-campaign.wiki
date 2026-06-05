@@ -13,11 +13,13 @@ The DM's knowledge base for an ongoing D&D 5e campaign set in **Shadowdale**, th
 
 ## Sessions
 
-- [Session 001 — The Missing Scout](https://github.com/nqs/fr-kids-campaign/blob/main/sessions/session%201/the-missing-scout.pdf)
-- [Session 002 — The Second Cleft](the-second-cleft-1-adventure)
-- [Session 003 — The Half-Mask Shrine](the-half-mask-shrine-1-adventure)
-- [Session 004 — The Greengrass Greengage Affair](the-greengrass-greengage-1-adventure)
-- [Session 005 — The Hawthorn Gate](the-hawthorn-gate-1-adventure)
+Each session has a **landing page** — a short summary plus links to the adventure, its images, and its other assets.
+
+- [Session 001 — The Missing Scout](the-missing-scout-0-overview)
+- [Session 002 — The Second Cleft](the-second-cleft-0-overview)
+- [Session 003 — The Half-Mask Shrine](the-half-mask-shrine-0-overview)
+- [Session 004 — The Greengrass Greengage Affair](the-greengrass-greengage-0-overview)
+- [Session 005 — The Hawthorn Gate](the-hawthorn-gate-0-overview)
 
 ## Reference Material
 

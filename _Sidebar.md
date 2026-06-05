@@ -9,8 +9,8 @@
 - [Session Log](session-log)
 
 **Sessions**
-- [001 — The Missing Scout](https://github.com/nqs/fr-kids-campaign/blob/main/sessions/session%201/the-missing-scout.pdf)
-- [002 — The Second Cleft](the-second-cleft-1-adventure)
-- [003 — The Half-Mask Shrine](the-half-mask-shrine-1-adventure)
-- [004 — Greengrass Greengage](the-greengrass-greengage-1-adventure)
-- [005 — The Hawthorn Gate](the-hawthorn-gate-1-adventure)
+- [001 — The Missing Scout](the-missing-scout-0-overview)
+- [002 — The Second Cleft](the-second-cleft-0-overview)
+- [003 — The Half-Mask Shrine](the-half-mask-shrine-0-overview)
+- [004 — Greengrass Greengage](the-greengrass-greengage-0-overview)
+- [005 — The Hawthorn Gate](the-hawthorn-gate-0-overview)
