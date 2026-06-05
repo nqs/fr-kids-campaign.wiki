@@ -36,7 +36,7 @@ tags:
 ### NPC Interactions
 - **Torval Dunmore** — first contact; vouched for the party, gave them Ulphor's note. Genuine concern for Tessar; now trusts the party.
 - **Lady Addee Ulphor** — hired the party; received the recovered intelligence with controlled calm. Favor extended: "my door is not closed to you." Privately confirmed the drow threat is real and worse than she's said publicly.
-- **Rellan Tessar** — rescued; dehydrated, three cracked ribs, grateful but not dramatic. DM ADDITION: add to [roster](../../campaign/roster) as recurring NPC.
+- **Rellan Tessar** — rescued; dehydrated, three cracked ribs, grateful but not dramatic. DM ADDITION: add to [roster](roster) as recurring NPC.
 - **Orvyn Tal** — introduced at session end; tested the party's discretion. Harper faction is now in play.
 
 ### Combat & Encounters
@@ -54,7 +54,7 @@ tags:
 
 > [!IMPORTANT]
 > **DM Notes**
-> - Add **Rellan Tessar** to [roster](../../campaign/roster) — he owes the party his life and should recur as a militia contact.
+> - Add **Rellan Tessar** to [roster](roster) — he owes the party his life and should recur as a militia contact.
 > - Track whether **Zeldrazz escaped** — if he was killed rather than retreating, remove from villain pool; if he fled down the cleft, he becomes a recurring antagonist who knows the party's faces.
 > - The **two remaining cleft sites** from the map are the natural Session 2 thread. Lady Ulphor will be the one to ask — she has the map.
 > - **Corwick Helm's cover-up** is unresolved. The party hasn't met him yet. Lady Ulphor's "management" of the situation is an open scene worth playing out.

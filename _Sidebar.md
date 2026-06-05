@@ -1,19 +1,19 @@
 ### [Home](Home)
 
 **Campaign Bible**
-- [World](campaign/world)
-- [Geography](campaign/geography)
-- [Factions](campaign/factions)
-- [Roster](campaign/roster)
-- [Party](campaign/party)
-- [Session Log](campaign/session-log)
+- [World](world)
+- [Geography](geography)
+- [Factions](factions)
+- [Roster](roster)
+- [Party](party)
+- [Session Log](session-log)
 
 **Sessions**
 - [001 — The Missing Scout](https://github.com/nqs/fr-kids-campaign/blob/main/sessions/session%201/the-missing-scout.pdf)
-- [002 — The Second Cleft](sessions/session-2/the-second-cleft-1-adventure)
-- [003 — The Half-Mask Shrine](sessions/session-3/the-half-mask-shrine-1-adventure)
-- [004 — Greengrass Greengage](sessions/session-4/the-greengrass-greengage-1-adventure)
-- [005 — The Hawthorn Gate](sessions/session-5/the-hawthorn-gate-1-adventure)
+- [002 — The Second Cleft](the-second-cleft-1-adventure)
+- [003 — The Half-Mask Shrine](the-half-mask-shrine-1-adventure)
+- [004 — Greengrass Greengage](the-greengrass-greengage-1-adventure)
+- [005 — The Hawthorn Gate](the-hawthorn-gate-1-adventure)
 
 **Operating Docs**
 - [Campaign Keeper](AGENTS)

@@ -358,7 +358,7 @@ tags:
 **Relationship with the party:**
 - *As of Session 004:* The party "drew blood and remembered the face." He named them *marked* and invited them to the full-moon audience, then escaped (bloodied/round-3 trigger). Recurring **villain-or-ally pending the audience.**
 
-**Statline:** Custom CR 5 fey. Full stat-block in [S4 combat tracker](../sessions/session-4/the-greengrass-greengage-2-combat-tracker). **Do not kill him** without accepting the consequence (a fey lord with a personal grievance). **(DM ADDITION)**
+**Statline:** Custom CR 5 fey. Full stat-block in [S4 combat tracker](the-greengrass-greengage-2-combat-tracker). **Do not kill him** without accepting the consequence (a fey lord with a personal grievance). **(DM ADDITION)**
 
 > [!NOTE]
 > **Source notes**
@@ -390,7 +390,7 @@ tags:
 - *Ward of the Gate* — no one passes the seam while he stands within 15 ft. of it.
 - *Berry shortcut* — Quillip's guest-token collapses the challenge to one symbolic round.
 
-**Statline:** Custom CR 5 fey (⚗️). Full stat-block in [S5 combat tracker](../sessions/session-5/the-hawthorn-gate-2-combat-tracker). **Do not kill him** — killing the gatekeeper sours the audience into a grievance. **(DM ADDITION)**
+**Statline:** Custom CR 5 fey (⚗️). Full stat-block in [S5 combat tracker](the-hawthorn-gate-2-combat-tracker). **Do not kill him** — killing the gatekeeper sours the audience into a grievance. **(DM ADDITION)**
 
 > [!NOTE]
 > **Source notes**
@@ -486,7 +486,7 @@ tags:
 > The exact destination of the portal anchor on the Underdark side. He doesn't fully know — he was given coordinates and a consecration rite, not a map.
 
 
-**Statline base:** Custom CR 6 cleric build (chain shirt + *shield of faith*; *spirit guardians*, *silence*, *spiritual weapon*, *bane*, *banishment*). Full stat-block in [S3 combat tracker](../sessions/session-3/the-half-mask-shrine-2-combat-tracker). **(DM ADDITION)**
+**Statline base:** Custom CR 6 cleric build (chain shirt + *shield of faith*; *spirit guardians*, *silence*, *spiritual weapon*, *bane*, *banishment*). Full stat-block in [S3 combat tracker](the-half-mask-shrine-2-combat-tracker). **(DM ADDITION)**
 
 > [!NOTE]
 > **Source notes**
@@ -528,7 +528,7 @@ tags:
 > That his demotion was real and that returning with Kto's head is, in his own mind, his only path back to field-officer rank.
 
 
-**Statline base:** Drow Elite Warrior reskin (MM p.128 baseline; +poison damage rider on shortsword; Parry reaction). Full stat-block in [S3 combat tracker](../sessions/session-3/the-half-mask-shrine-2-combat-tracker). **(DM ADDITION)**
+**Statline base:** Drow Elite Warrior reskin (MM p.128 baseline; +poison damage rider on shortsword; Parry reaction). Full stat-block in [S3 combat tracker](the-half-mask-shrine-2-combat-tracker). **(DM ADDITION)**
 
 > [!NOTE]
 > **Source notes**

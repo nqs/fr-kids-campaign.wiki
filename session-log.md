@@ -17,10 +17,10 @@ tags:
 
 | # | Title | Log |
 |---|-------|-----|
-| 001 | The Missing Scout | [session 1 - log](../sessions/session-1/session-1-log) |
-| 002 | The Hawthorn Chimney | [session 2 - log](../sessions/session-2/session-2-log) |
-| 003 | The Half-Mask Shrine | [session 3 - log](../sessions/session-3/session-3-log) |
-| 004 | Greengrass in Shadowdale | [session 4 - log](../sessions/session-4/session-4-log) |
+| 001 | The Missing Scout | [session 1 - log](session-1-log) |
+| 002 | The Hawthorn Chimney | [session 2 - log](session-2-log) |
+| 003 | The Half-Mask Shrine | [session 3 - log](session-3-log) |
+| 004 | Greengrass in Shadowdale | [session 4 - log](session-4-log) |
 
 ---
 
@@ -37,7 +37,7 @@ The drow staging sites are all closed, but the **Vhaeraunians will retaliate** o
 ---
 
 ## Recent Session — Session 004 Quick Reference
-**Title:** Greengrass in Shadowdale · **Full log:** [session 4 - log](../sessions/session-4/session-4-log)
+**Title:** Greengrass in Shadowdale · **Full log:** [session 4 - log](session-4-log)
 
 - Party returned to Shadowdale on the **eve of the Greengrass Festival**; no road encounters.
 - **Debriefed Brynn first** (at Orvyn's bookshop, honoring the first-call arrangement), then **Lady Ulphor** at the Ashaba House.

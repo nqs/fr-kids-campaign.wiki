@@ -4,20 +4,20 @@ The DM's knowledge base for an ongoing D&D 5e campaign set in **Shadowdale**, th
 
 ## Campaign Bible
 
-- [world](campaign/world) — setting overview, cosmology, timeline, tone
-- [geography](campaign/geography) — regions, cities, travel distances, climate
-- [factions](campaign/factions) — organizations, their goals, their conflicts
-- [roster](campaign/roster) — NPCs and relationships
-- [party](campaign/party) — current PCs, levels, classes, backstories, goals
-- [session-log](campaign/session-log) — what's happened so far, loose ends, foreshadowing
+- [world](world) — setting overview, cosmology, timeline, tone
+- [geography](geography) — regions, cities, travel distances, climate
+- [factions](factions) — organizations, their goals, their conflicts
+- [roster](roster) — NPCs and relationships
+- [party](party) — current PCs, levels, classes, backstories, goals
+- [session-log](session-log) — what's happened so far, loose ends, foreshadowing
 
 ## Sessions
 
 - [Session 001 — The Missing Scout](https://github.com/nqs/fr-kids-campaign/blob/main/sessions/session%201/the-missing-scout.pdf)
-- [Session 002 — The Second Cleft](sessions/session-2/the-second-cleft-1-adventure)
-- [Session 003 — The Half-Mask Shrine](sessions/session-3/the-half-mask-shrine-1-adventure)
-- [Session 004 — The Greengrass Greengage Affair](sessions/session-4/the-greengrass-greengage-1-adventure)
-- [Session 005 — The Hawthorn Gate](sessions/session-5/the-hawthorn-gate-1-adventure)
+- [Session 002 — The Second Cleft](the-second-cleft-1-adventure)
+- [Session 003 — The Half-Mask Shrine](the-half-mask-shrine-1-adventure)
+- [Session 004 — The Greengrass Greengage Affair](the-greengrass-greengage-1-adventure)
+- [Session 005 — The Hawthorn Gate](the-hawthorn-gate-1-adventure)
 
 ## Reference Material
 
@@ -66,7 +66,7 @@ fr-kids-campaign/
 
 ## Linking between pages
 
-Pages link to one another with **standard relative Markdown links** — e.g. `[roster](campaign/roster)` — rather than Obsidian `[[wikilinks]]`. Relative links resolve correctly in the repo file browser, in pull-request diffs, and in the rendered GitHub Wiki. Spaces in session-folder paths are URL-encoded as `%20`.
+Pages link to one another with **standard relative Markdown links** — e.g. `[roster](roster)` — rather than Obsidian `[[wikilinks]]`. Relative links resolve correctly in the repo file browser, in pull-request diffs, and in the rendered GitHub Wiki. Spaces in session-folder paths are URL-encoded as `%20`.
 
 > [!NOTE]
 > If you publish these pages to the repo's actual GitHub Wiki (the separate `*.wiki.git`), GitHub also supports `[[Page Title]]` wikilink syntax there. The relative-link form used here was chosen because it works everywhere, including normal repo browsing.
