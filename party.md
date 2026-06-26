@@ -24,7 +24,7 @@ Each PC now has their own page with the full stat block, features, proficiencies
 - [Yinu](party-yinu) — Wizard 5 (Order of Scribes), Aasimar · *arcane blaster / controller* · Player: Sev
 - [Nalith](party-nalith) — Druid 5 (Circle of Dreams), Tiefling · *support / healer / controller* · Player: Piper
 - [Naan](party-naan) — Warlock 5 (Celestial), Aasimar · *eldritch striker / secondary healer* · Player: Lilli
-- [Dirk](party-dirk) — Rogue 5 (Thief), Orc · *scout / infiltration / skirmisher* · Player: silverstrike1/Ari *(joined Session 005)*
+- [Dirk](party-dirk) — Rogue 5 (Thief), Orc · *scout / infiltration / skirmisher* · Player: Ari *(joined Session 005)*
 
 **Paused (not currently in the campaign):**
 - [Loric T.](party-loric-t) — Sorcerer 5 (Draconic), Tiefling · *arcane blaster / metamagic* · Player: Lily — **paused; may return only on DM say-so**
@@ -40,7 +40,7 @@ Each PC now has their own page with the full stat block, features, proficiencies
 | [Yinu](party-yinu) | Sev | Wizard (Scribes) | 5 | Aasimar | Arcane blaster/controller |
 | [Nalith](party-nalith) | Piper | Druid (Dreams) | 5 | Tiefling | Support/healer/controller |
 | [Naan](party-naan) | Lilli | Warlock (Celestial) | 5 | Aasimar | Eldritch striker / secondary healer |
-| [Dirk](party-dirk) | silverstrike1 | Rogue (Thief) | 5 | Orc | Scout / infiltration / skirmisher |
+| [Dirk](party-dirk) | Ari | Rogue (Thief) | 5 | Orc | Scout / infiltration / skirmisher |
 | ~~[Loric T.](party-loric-t)~~ *(paused)* | Lily | Sorcerer (Draconic) | 5 | Tiefling | *Out of campaign — may return on DM say-so* |
 
 ### Strengths
