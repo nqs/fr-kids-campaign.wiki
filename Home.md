@@ -20,6 +20,7 @@ Each session has a **landing page** — a short summary plus links to the advent
 - [Session 003 — The Half-Mask Shrine](the-half-mask-shrine-0-overview)
 - [Session 004 — The Greengrass Greengage Affair](the-greengrass-greengage-0-overview)
 - [Session 005 — The Hawthorn Gate](the-hawthorn-gate-0-overview)
+- [Session 006 — The Green Lord's Court](the-green-lords-court-0-overview) *(planned)*
 
 ## Reference Material
 
